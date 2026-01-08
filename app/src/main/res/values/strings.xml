@@ -1,0 +1,71 @@
+<resources>
+    <string name="makanan">Makanan</string>
+    <string name="minuman">Minuman</string>
+    <string name="Totalbayar">Total Bayar</string>
+
+    <string name="menuutama">Menu Utama</string>
+    <string name="formulir">Formulir</string>
+    <string name="kalkulator">Kalkulator</string>
+    <string name="notatransaksi">Nota transaksi</string>
+    <string name="suhu">Konversi suhu</string>
+    <string name="profile">profile</string>
+    <string name="exit">exit</string>
+    <string name="menulain">Menu lain</string>
+    <string name="menutambahan">Menu tambahan</string>
+
+    <string name="hasilpendaftaran">Hasil Pendaftaran</string>
+    <string name="profile">Profile</string>
+    <string name="alamat">Alamat</string>
+    <string name="nomorHp">nomorHp</string>
+    <string name="agama">Agama</string>
+    <string name="jeniskelamin">Jenis kelamin</string>
+    <string name="hobi">Hobi</string>
+    <string name="kembali">Kembali</string>
+
+    <string name="apakahandainginkeluar">Apakah anda ingin keluar</string>
+    <string name="Ya">Ya</string>
+    <string name="Tidak">Tidak</string>
+
+    <string name="Nama">Nama</string>
+    <string name="Email">E mail</string>
+    <string name="Namapengguna">Nama pengguna</string>
+    <string name="NomorHp">NomorHp</string>
+    <string name="Alamat">Alamat</string>
+
+    <string name="Nonota">Nota</string>
+    <string name="Waktu">Waktu</string>
+    <string name="Kasir">Kasir</string>
+    <string name="Subtotal8produk">Subtotal 8 produk</string>
+    <string name="Total">Total</string>
+    <string name="Tunai">Tunai</string>
+    <string name="Kembalian">Kembalian</string>
+    <string name="Terbayar29Nov252024">Terbayar 29 Nov 25 20:24</string>
+    <string name="Dicetak">Dicetak: SALWA</string>
+    <string name="Totalbayar">Total bayar</string>
+    <string name="kotasurakarta">Kota Surakarta</string>
+
+    <string name="konversisuhu">Konversi suhu</string>
+    <string name="masukkannilai">Masukkan nilai</string>
+    <string name="dari">Dari</string>
+    <string name="Ke">Ke</string>
+    <string name="Hasil">Hasil</string>
+    <string name="Hasil">Hasil</string>
+
+    <string name="frompendaftaran">From Pendaftaran</string>
+    <string name="masukkannama">Masukkan Nama Lengkap</string>
+    <string name="masukkanalamat">Masukkan Alamat</string>
+    <string name="masukkannomor">Masukkan Nomor HP</string>
+    <string name="jeniskelamin">Jenis Kelamin</string>
+    <string name="lakilaki">Laki-laki</string>
+    <string name="perempuan">Perempuan</string>
+    <string name="hobi">Hobi</string>
+    <string name="membaca">Membaca</string>
+    <string name="makan">Makan</string>
+    <string name="tidur">Tidur</string>
+    <string name="olahraga">Olahraga</string>
+    <string name="Simpan">Simpan</string>
+
+
+
+
+</resources>

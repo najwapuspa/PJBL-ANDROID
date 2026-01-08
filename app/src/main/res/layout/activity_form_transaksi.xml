@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#641717"
+            android:padding="10dp"
+            android:gravity="center">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Waroeng Soeto"
+                android:textSize="25sp"
+                android:textStyle="bold|italic"
+                android:textColor="#FFFFFF"
+                android:letterSpacing="0.05"/>
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="16dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/makanan"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#8B2E3E"
+                android:layout_marginBottom="16dp"
+                android:layout_gravity="center"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Soto"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(5.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlSoto"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Timlo"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(10.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlTimlo"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Kare"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(12.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlKare"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Ketoprak"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(15.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlKetoprak"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Coto Makassar"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(25.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlCotoMakassar"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/minuman"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#8B2E3E"
+                android:layout_marginBottom="16dp"
+                android:layout_gravity="center"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Es Teh"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(3.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlEsTeh"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Es Jeruk"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(4.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlEsJeruk"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Teh Panas"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(3.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlAirMineral"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Teh Tarik"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(10.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlTehTarik"
+                    android:layout_width="60dp"
+                    android:layout_height="50dp"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Air Mineral"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="(5.000)"
+                    android:textColor="#4A4A4A"
+                    android:textSize="16sp"
+                    android:layout_marginEnd="16dp"/>
+
+                <EditText
+                    android:id="@+id/etJmlTehPanas"
+                    android:layout_width="60dp"
+                    android:layout_height="wrap_content"
+                    android:hint="Jml"
+                    android:inputType="number"
+                    android:gravity="center"
+                    android:background="@drawable/button_background"
+                    android:padding="8dp"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="48dp"/>
+
+        <Button
+            android:id="@+id/btnHitung"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:backgroundTint="#8B2E3E"
+            android:paddingHorizontal="48dp"
+            android:paddingVertical="12dp"
+            android:text="@string/Totalbayar"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
